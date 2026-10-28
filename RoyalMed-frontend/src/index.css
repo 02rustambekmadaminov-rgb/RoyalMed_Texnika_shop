@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172a33;
+  background: #f8faf9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --page: #f8faf9;
+  --surface: #fff;
+  --surface-muted: #f1f5f4;
+  --ink: #172a33;
+  --muted: #77868a;
+  --line: #e7ecea;
+  --green: #0c7a69;
+  --green-dark: #075b50;
+  --green-pale: #e9f4f1;
+  --shadow: 0 1rem 3.125rem rgba(19, 51, 49, 0.08);
+  --admin-page: #f5f7f8;
+  --admin-surface: #fff;
+  --admin-surface-muted: #fafbfb;
+  --admin-ink: #26363e;
+  --admin-muted: #74828a;
+  --admin-line: #e8edef;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #111a1c;
+  --surface: #182426;
+  --surface-muted: #202f31;
+  --ink: #e5eeec;
+  --muted: #a0b0ad;
+  --line: #2a3a3b;
+  --green: #6bc4ad;
+  --green-dark: #8bd6c3;
+  --green-pale: #203b38;
+  --shadow: 0 1rem 3.125rem rgba(0, 0, 0, 0.25);
+  --admin-page: #111a1c;
+  --admin-surface: #182426;
+  --admin-surface-muted: #202f31;
+  --admin-ink: #e5eeec;
+  --admin-muted: #a0b0ad;
+  --admin-line: #2a3a3b;
+}
+
+html {
+  min-width: 20rem;
+  min-height: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+a { color: inherit; text-decoration: none; }
+img, picture, video, canvas, svg { display: block; max-width: 100%; }
+button, input, select, textarea { margin: 0; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 0.1875rem solid rgba(12, 122, 105, 0.32);
+  outline-offset: 0.1875rem;
+}
+
+::selection { background: rgba(12, 122, 105, 0.2); }
+
+.sr-only {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  padding: 0;
+  margin: -0.0625rem;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

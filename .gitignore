@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+Royalmed-backend/data/*.sqlite
+Royalmed-backend/data/*.sqlite-shm
+Royalmed-backend/data/*.sqlite-wal

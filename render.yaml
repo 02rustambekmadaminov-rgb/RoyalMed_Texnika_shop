@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: royalmed-shop
+    runtime: node
+    plan: starter
+    region: oregon
+    buildCommand: npm --prefix Royalmed-backend install && npm --prefix RoyalMed-frontend install && npm --prefix RoyalMed-frontend run build
+    startCommand: npm --prefix Royalmed-backend start
+    healthCheckPath: /api/health
+    disk:
+      name: royalmed-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: ADMIN_USERNAME
+        value: royalmed-admin
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: DB_PATH
+        value: /var/data/royalmed.sqlite
