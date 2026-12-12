@@ -19,7 +19,20 @@ server.listen(port, () => {
   console.log(`Royal Med API http://localhost:${port} manzilida ishga tushdi.`)
 })
 
+const keepAliveUrl = process.env.RENDER_EXTERNAL_URL
+  ? `${process.env.RENDER_EXTERNAL_URL.replace(/\/$/, '')}/api/health`
+  : null
+const keepAliveTimer = keepAliveUrl
+  ? setInterval(() => {
+      fetch(keepAliveUrl)
+        .catch((error) => console.error('Render keep-alive so‘roviga xato:', error.message))
+    }, 2 * 60 * 1000)
+  : null
+
+keepAliveTimer?.unref()
+
 function shutdown() {
+  keepAliveTimer && clearInterval(keepAliveTimer)
   server.close(() => {
     database.close()
     process.exit(0)
