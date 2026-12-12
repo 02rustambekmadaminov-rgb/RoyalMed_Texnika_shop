@@ -26,7 +26,7 @@ function AdminLogin({ onLogin }) {
       <form className="admin-login-card" onSubmit={submit}>
         <div className="admin-login-brand">
           <span className="brand__mark"><span>+</span></span>
-          <span className="brand__name">royal<span>med</span><small>ADMIN PANEL</small></span>
+          <span className="brand__name"><span className="brand__initial">R</span>oyal<span>med</span><small>ADMIN PANEL</small></span>
         </div>
         <span className="admin-eyebrow">XAVFSIZ KIRISH</span>
         <h1>Admin panelga kirish</h1>

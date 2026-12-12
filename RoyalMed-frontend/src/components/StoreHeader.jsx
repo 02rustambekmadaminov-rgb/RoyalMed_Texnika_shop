@@ -14,7 +14,7 @@ function StoreHeader({ activePage, cartCount, onCartClick, onNavigate, onSearch,
     <header className={`site-header${searchOpen ? ' search-open' : ''}`}>
       <a className="brand" href="/" onClick={(event) => navigateTo(event, '/')} aria-label="Royal Med bosh sahifa">
         <span className="brand__mark"><span>+</span></span>
-        <span className="brand__name">royal<span>med</span><small>TIBBIY TEXNIKA</small></span>
+        <span className="brand__name"><span className="brand__initial">R</span>oyal<span>med</span><small>TIBBIY TEXNIKA</small></span>
       </a>
       <nav className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Asosiy navigatsiya">
         <a className={activePage === 'home' ? 'main-nav__active' : ''} href="/" onClick={(event) => navigateTo(event, '/')}>Bosh sahifa</a>

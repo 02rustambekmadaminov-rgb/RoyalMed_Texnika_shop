@@ -15,7 +15,7 @@ function AdminLayout({ activePage, children, onLogout, onNavigate, onThemeToggle
       <aside className="admin-sidebar">
         <a className="admin-brand" href="/admin" onClick={(event) => navigate(event, '/admin')}>
           <span className="brand__mark"><span>+</span></span>
-          <span className="brand__name">royal<span>med</span><small>ADMIN PANEL</small></span>
+          <span className="brand__name"><span className="brand__initial">R</span>oyal<span>med</span><small>ADMIN PANEL</small></span>
         </a>
         <span className="admin-nav-label">BOSHQARUV</span>
         <nav className="admin-nav" aria-label="Admin menyu">
